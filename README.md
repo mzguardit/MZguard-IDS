@@ -10,15 +10,24 @@ MZGuard is a real-time Intrusion Detection System (IDS) and endpoint security pl
 
 ## Table of Contents
 
-1. [Overview](#overview)
-2. [Privacy and Identity (8 Modules)](#privacy-and-identity-8-modules)
-3. [Security and Threat Prevention (11 Modules)](#security-and-threat-prevention-11-modules)
-4. [System Hardening and Response](#system-hardening-and-response)
-5. [Ransomware Shield and USB Defense](#ransomware-shield-and-usb-defense)
-6. [Enhanced IDS and Firewall](#enhanced-ids-and-firewall)
-7. [System Requirements](#system-requirements)
-8. [Privacy and Compliance](#privacy-and-compliance)
-9. [Resources and License](#resources-and-license)
+1. [Demo](#demo)
+2. [Overview](#overview)
+3. [Privacy and Identity (8 Modules)](#privacy-and-identity-8-modules)
+4. [Security and Threat Prevention (11 Modules)](#security-and-threat-prevention-11-modules)
+5. [System Hardening and Response](#system-hardening-and-response)
+6. [Ransomware Shield and USB Defense](#ransomware-shield-and-usb-defense)
+7. [Enhanced IDS and Firewall](#enhanced-ids-and-firewall)
+8. [System Requirements](#system-requirements)
+9. [Privacy and Compliance](#privacy-and-compliance)
+10. [Resources and License](#resources-and-license)
+
+---
+
+## Demo
+
+See the MZGuard Agent workflow and real-time protection interface in action:
+
+- [Watch MZGuard Agent Demo (WebM)](https://mzguard.com/assets/media/mzguard-agent.webm?v=1)
 
 ---
 
