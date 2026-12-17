@@ -4,7 +4,7 @@ MZGuard is a real-time Intrusion Detection System (IDS) and endpoint security pl
 
 
 
-https://github.com/user-attachments/assets/b5532d9c-6362-4fe2-8b83-cebcf720edcd
+https://mzguard.com/assets/media/mzguard-agent.webm?v=1
 
 
 - **24+ Protection Modules** across privacy, ransomware defense, exploit prevention, USB security, and network monitoring
