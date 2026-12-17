@@ -3,7 +3,7 @@
 MZGuard is a real-time Intrusion Detection System (IDS) and endpoint security platform for Windows (Windows 7, 10, 11, and Server). Designed to run alongside your existing antivirus rather than replacing it, MZGuard monitors system behavior, script execution, device activity, and network traffic locally to stop ransomware, keyloggers, exploit carriers, and advanced attack patterns.
 
 
-[![Guarda la demo di MZGuard](https://mzguard.com/assets/media/anteprima.png)](https://mzguard.com/assets/media/mzguard-agent.webm?v=1)
+[![Guarda la demo di MZGuard](./anteprima.png)](https://mzguard.com/assets/media/mzguard-agent.webm?v=1)
 
 
 
